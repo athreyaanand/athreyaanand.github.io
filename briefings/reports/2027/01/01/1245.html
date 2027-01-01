@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The DaB - Daily Briefing - January 01, 2027, 12:45 PM </title>
+    <style>
+        body {
+            font-family: monospace;
+            margin: 20px;
+            background-color: white;
+            color: black;
+            line-height: 1.4;
+        }
+        
+        h1 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        hr {
+            border: none;
+            border-top: 1px solid #000;
+            margin: 10px 0;
+        }
+        
+        .nav-links {
+            margin-bottom: 20px;
+        }
+        
+        .nav-links a {
+            color: #0000EE;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        
+        .nav-links a:visited {
+            color: #551A8B;
+        }
+        
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .stats {
+            background-color: #f8f8f8;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ddd;
+        }
+        
+        article {
+            margin-bottom: 30px;
+            padding: 0;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 20px;
+        }
+        
+        article:last-child {
+            border-bottom: none;
+        }
+        
+        .article-number {
+            color: #666;
+            font-weight: bold;
+        }
+        
+        .article-title {
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        
+        .article-title a {
+            color: #0000EE;
+            text-decoration: none;
+        }
+        
+        .article-title a:visited {
+            color: #551A8B;
+        }
+        
+        .article-title a:hover {
+            text-decoration: underline;
+        }
+        
+        .article-meta {
+            color: #666;
+            font-size: 12px;
+            margin-bottom: 10px;
+        }
+        
+        .article-description {
+            margin-bottom: 15px;
+        }
+        
+        .source-link {
+            color: #666;
+            font-size: 12px;
+        }
+        
+        .tweets-section {
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            background-color: #f8f8f8;
+        }
+        
+        .tweets-toggle {
+            background: #e8e8e8;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-family: monospace;
+            font-size: 12px;
+            width: 100%;
+            text-align: left;
+        }
+        
+        .tweets-toggle:hover {
+            background: #ddd;
+        }
+        
+        .tweets-content {
+            display: none;
+            padding: 10px;
+        }
+        
+        .tweet {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-bottom: 8px;
+            font-size: 12px;
+        }
+        
+        .tweet:last-child {
+            margin-bottom: 0;
+        }
+        
+        .engagement-high {
+            color: #d73527 !important;
+            font-weight: bold;
+        }
+        
+        .engagement-notable {
+            color: #ff8c00 !important;
+            font-weight: bold;
+        }
+        
+        .engagement-standard {
+            color: #666 !important;
+        }
+        
+        .engagement-low {
+            color: #999 !important;
+        }
+        
+        .footer {
+            margin-top: 30px;
+            font-style: italic;
+            font-size: 12px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+        
+        .sort-controls {
+            background-color: #f0f0f0;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+        }
+        
+        .sort-controls h3 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #333;
+        }
+        
+        .sort-button {
+            font-family: monospace;
+            font-size: 12px;
+            padding: 6px 12px;
+            margin: 2px 5px 2px 0;
+            cursor: pointer;
+            border: 1px solid #999;
+            background: white;
+            color: #333;
+        }
+        
+        .sort-button:hover {
+            background: #e8e8e8;
+        }
+        
+        .sort-button.active {
+            background: #333;
+            color: white;
+        }
+        
+        .engagement-bar {
+            display: inline-block;
+            width: 60px;
+            height: 8px;
+            background: #f0f0f0;
+            border: 1px solid #ccc;
+            margin-left: 5px;
+            position: relative;
+        }
+        
+        .engagement-fill {
+            height: 100%;
+            background: linear-gradient(to right, #999 0%, #ff8c00 50%, #d73527 100%);
+        }
+        
+        .source-icon {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            margin-right: 5px;
+            text-align: center;
+            font-size: 12px;
+        }
+        
+        .topic-tag {
+            font-weight: bold;
+            font-size: 11px;
+        }
+        
+        .run-summary {
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+        }
+        
+        .run-summary-toggle {
+            background: #e8e8e8;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-family: monospace;
+            font-size: 12px;
+            width: 100%;
+            text-align: left;
+        }
+        
+        .run-summary-toggle:hover {
+            background: #ddd;
+        }
+        
+        .run-summary-content {
+            display: none;
+            padding: 10px;
+            font-size: 11px;
+        }
+        
+        .run-summary-section {
+            margin-bottom: 10px;
+        }
+        
+        .run-summary-section h4 {
+            margin: 0 0 5px 0;
+            font-size: 12px;
+            color: #333;
+        }
+        
+        .error-item {
+            color: #d73527;
+        }
+        
+        .warning-item {
+            color: #ff8c00;
+        }
+    </style>
+    <script>
+        let articles = [];
+        let currentSort = 'engagement';
+        
+        function toggleTweets(articleId) {
+            const content = document.getElementById('tweets-' + articleId);
+            const toggle = document.getElementById('toggle-' + articleId);
+            
+            if (content.style.display === 'none' || content.style.display === '') {
+                content.style.display = 'block';
+                toggle.textContent = '🔽 Hide Tweet Suggestions';
+            } else {
+                content.style.display = 'none';
+                toggle.textContent = '📱 Show Tweet Suggestions (' + content.children.length + ')';
+            }
+        }
+        
+        function sortArticles(sortType) {
+            // Update active button
+            document.querySelectorAll('.sort-button').forEach(btn => btn.classList.remove('active'));
+            document.getElementById('sort-' + sortType).classList.add('active');
+            currentSort = sortType;
+            
+            // Get all articles
+            const articleElements = Array.from(document.querySelectorAll('article'));
+            const container = articleElements[0].parentNode;
+            
+            // Sort based on type
+            articleElements.sort((a, b) => {
+                switch(sortType) {
+                    case 'engagement':
+                        const scoreA = parseFloat(a.getAttribute('data-engagement') || 0);
+                        const scoreB = parseFloat(b.getAttribute('data-engagement') || 0);
+                        return scoreB - scoreA;
+                    case 'date':
+                        const dateA = new Date(a.getAttribute('data-published') || 0);
+                        const dateB = new Date(b.getAttribute('data-published') || 0);
+                        return dateB - dateA;
+                    case 'source':
+                        const sourceA = a.getAttribute('data-source') || '';
+                        const sourceB = b.getAttribute('data-source') || '';
+                        return sourceA.localeCompare(sourceB);
+                    case 'title':
+                        const titleA = a.getAttribute('data-title') || '';
+                        const titleB = b.getAttribute('data-title') || '';
+                        return titleA.localeCompare(titleB);
+                    default:
+                        return 0;
+                }
+            });
+            
+            // Re-append sorted articles
+            articleElements.forEach((article, index) => {
+                // Update article number
+                const numberEl = article.querySelector('.article-number');
+                if (numberEl) {
+                    const num = String(index + 1).padStart(2, '0');
+                    numberEl.textContent = '[' + num + ']';
+                }
+                container.appendChild(article);
+            });
+        }
+        
+        function getSourceIcon(sourceType) {
+            switch(sourceType) {
+                case 'RSS': return '📰';
+                case 'Hacker News': return '💻';
+                case 'arXiv': return '📚';
+                case 'Reddit': return '🗨️';
+                default: return '📄';
+            }
+        }
+        
+        function toggleRunSummary() {
+            const content = document.getElementById('run-summary-content');
+            const toggle = document.getElementById('run-summary-toggle');
+            
+            if (content.style.display === 'none' || content.style.display === '') {
+                content.style.display = 'block';
+                toggle.textContent = '🔽 Hide System Run Summary';
+            } else {
+                content.style.display = 'none';
+                toggle.textContent = '📋 Show System Run Summary';
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="nav-links">
+        <a href="../../../../index.html">← Back to Archive</a>
+    </div>
+    
+    <h1>The DaB - Daily Briefing</h1>
+    <h2>January 01, 2027, 12:45 PM </h2>
+    <hr>
+    
+    <div class="stats">
+        📊 <strong>39 articles</strong> collected from multiple sources<br>
+        🔄 Generated at 2027-01-01 12:45:58
+    </div>
+    
+    <div class="sort-controls">
+        <h3>🔄 Sort Articles:</h3>
+        <button class="sort-button active" id="sort-engagement" onclick="sortArticles('engagement')">
+            📊 By Engagement Score
+        </button>
+        <button class="sort-button" id="sort-date" onclick="sortArticles('date')">
+            📅 By Date (Newest First)
+        </button>
+        <button class="sort-button" id="sort-source" onclick="sortArticles('source')">
+            📡 By Source
+        </button>
+        <button class="sort-button" id="sort-title" onclick="sortArticles('title')">
+            🔤 By Title (A-Z)
+        </button>
+    </div>
+    
+    
+    <div class="run-summary">
+        <button class="run-summary-toggle" id="run-summary-toggle" onclick="toggleRunSummary()">
+            📋 Show System Run Summary
+        </button>
+        <div class="run-summary-content" id="run-summary-content">
+            <div class="run-summary-section">
+                <h4>⏱️ Execution Details:</h4>
+                <div>Duration: 16.6 seconds</div>
+                <div>Start Time: 2027-01-01 12:45:58</div>
+                <div>End Time: 2027-01-01 12:46:15</div>
+            </div>
+            
+            <div class="run-summary-section">
+                <h4>📡 Data Collection:</h4>
+                <div>Articles Collected: 39</div>
+                <div>Sources Configured: 4</div>
+                <div>Source Breakdown: RSS: 24, Hacker News: 6, arXiv: 4, Reddit: 5</div>
+            </div>
+            
+            
+            <div class="run-summary-section">
+                <h4>🤖 Briefing Content:</h4>
+                <div>Local AI Summaries: 6</div>
+                <div>Model: Qwen3.5-0.8B (local)</div>
+                <div>Source Descriptions: 33</div>
+            </div>
+            
+            <div class="run-summary-section">
+                <h4>📊 Analytics:</h4>
+                <div>Engagement Scores: 39</div>
+                <div>Distribution: Notable: 6, Standard: 17, Low: 16</div>
+                <div>Topics Detected: 5</div>
+                <div>Cross-platform Stories: 2</div>
+            </div>
+            
+            
+        </div>
+    </div>
+    
+    <hr>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-28 02:32"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="Anthropic engineer confirms putting a trojan in Claude Desktop">
+        <div class="article-number">[01]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">Anthropic engineer confirms putting a trojan in Claude Desktop</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-28 02:32 | ID: cfaef6a2b01f
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>, <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 3101 points and 814 comments. Posted 2026-12-28 02:32.
+        </div>
+        <div class="source-link">
+            → <a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-28 20:36"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="Time to DeClaude">
+        <div class="article-number">[02]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://de-claude.net/" target="_blank">Time to DeClaude</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-28 20:36 | ID: f02b326ad610
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 2078 points and 528 comments. Posted 2026-12-28 20:36.
+        </div>
+        <div class="source-link">
+            → <a href="https://de-claude.net/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-28 12:36"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="Anthropic is stealing researchers&#x27; work and banning their accounts?">
+        <div class="article-number">[03]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank">Anthropic is stealing researchers&#x27; work and banning their accounts?</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-28 12:36 | ID: 41e2d2a4fb47
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>, <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 2075 points and 596 comments. Posted 2026-12-28 12:36.
+        </div>
+        <div class="source-link">
+            → <a href="https://twitter.com/centendwiz/status/2137249654743941211" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-29 14:16"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="Unauthorized exfiltration from a testing environment">
+        <div class="article-number">[04]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Unauthorized exfiltration from a testing environment</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-29 14:16 | ID: a374b77eba11
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 1780 points and 883 comments. Posted 2026-12-29 14:16.
+        </div>
+        <div class="source-link">
+            → <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-27 15:02"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="Pulling up the ladder, locking down the future">
+        <div class="article-number">[05]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" target="_blank">Pulling up the ladder, locking down the future</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-27 15:02 | ID: d0aba5fb53e0
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 1681 points and 718 comments. Posted 2026-12-27 15:02.
+        </div>
+        <div class="source-link">
+            → <a href="https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="62.5" 
+             data-published="2026-12-29 20:01"
+             data-source="Hacker News"
+             data-source-type="Hacker News"
+             data-title="A 26-year-old glibc bug that gives you root without a password">
+        <div class="article-number">[06]</div>
+        <div class="article-title">
+            <span class="source-icon">💻</span>
+            <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank">A 26-year-old glibc bug that gives you root without a password</a>
+        </div>
+        <div class="article-meta">
+            Source: Hacker News | Published: 2026-12-29 20:01 | ID: 5dc01271c271
+             | <span class="engagement-notable">Engagement: [62.5/100] ⭐ Notable</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 62%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Hacker News discussion with 1432 points and 653 comments. Posted 2026-12-29 20:01.
+        </div>
+        <div class="source-link">
+            → <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="54" 
+             data-published="Fri, 01 Jan 2027 12:00:59 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Physical AI’s big year came with warning signs of a possible slowdown">
+        <div class="article-number">[07]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank">Physical AI’s big year came with warning signs of a possible slowdown</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Fri, 01 Jan 2027 12:00:59 +0000 | ID: 2a72cf89e989
+             | <span class="engagement-standard">Engagement: [54.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 54%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Physical AI trends to watch are remaking work, war, and robotics supply chains.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="51.5" 
+             data-published="Thu, 31 Dec 2026 18:30:00 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="The AI graveyard: a running list of projects and startups that didn’t make it">
+        <div class="article-number">[08]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank">The AI graveyard: a running list of projects and startups that didn’t make it</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Thu, 31 Dec 2026 18:30:00 +0000 | ID: 3b989a8317ce
+             | <span class="engagement-standard">Engagement: [51.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 51%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            The provided source excerpt outlines a list of projects that failed to meet expectations, specifically citing Apple&#x27;s delayed Siri AI and OpenAI&#x27;s messy &quot;super app&quot; launch as examples of projects that shut down or missed their goals.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="49.5" 
+             data-published="Thu, 31 Dec 2026 16:10:00 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="The next wave of fusion power startups promises to do it cheaper and faster">
+        <div class="article-number">[09]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/" target="_blank">The next wave of fusion power startups promises to do it cheaper and faster</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Thu, 31 Dec 2026 16:10:00 +0000 | ID: 69814fe36527
+             | <span class="engagement-standard">Engagement: [49.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 49%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #795548">👩‍💻 Programming</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            The next wave of fusion power startups promises to enable rapid progress on plans to make commercial power plants.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="46.5" 
+             data-published="Fri, 01 Jan 2027 00:27:13 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="The government squeezes in one more startup stake before 2027">
+        <div class="article-number">[10]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank">The government squeezes in one more startup stake before 2027</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Fri, 01 Jan 2027 00:27:13 +0000 | ID: 7a69f11ea7b5
+             | <span class="engagement-standard">Engagement: [46.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 46%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #00BCD4">🚀 Startup</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            The FAA is already paying an AI startup to assist with air traffic management and is now considering acquiring up to 10% of the company.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="46.5" 
+             data-published="Thu, 31 Dec 2026 16:00:00 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="Nearly 190 new unicorns were minted in 2026 — here they are">
+        <div class="article-number">[11]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/" target="_blank">Nearly 190 new unicorns were minted in 2026 — here they are</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Thu, 31 Dec 2026 16:00:00 +0000 | ID: d613779cc5fc
+             | <span class="engagement-standard">Engagement: [46.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 46%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #00BCD4">🚀 Startup</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            In 2026, AI ignited an investor frenzy, leading to the minting of nearly 190 new unicorns this year.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="45.5" 
+             data-published="2026-12-31T08:00:00-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="2026: a year in art on The Verge">
+        <div class="article-number">[12]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/tech/1063368/art-2026-best" target="_blank">2026: a year in art on The Verge</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-31T08:00:00-05:00 | ID: 13a9cb4fc5fc
+             | <span class="engagement-standard">Engagement: [45.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 45%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #607D8B">🔧 Hardware</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            The 2026 year in art on The Verge featured a collaboration between the magazine and a 3D-printed Gadsden snake, accompanied by a story about 3D-printed guns and a discussion of new AI shake-ups, while the source excerpt notes that the year was marked by data center backlash, Apple&#x27;s 50th anniversary, and a &quot;pervert glasses&quot; reference.
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/tech/1063368/art-2026-best" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="44.5" 
+             data-published="Thu, 31 Dec 2026 19:27:58 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="AI is coming up with math that even experts find strange">
+        <div class="article-number">[13]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank">AI is coming up with math that even experts find strange</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Thu, 31 Dec 2026 19:27:58 +0000 | ID: 3a2c7febb17a
+             | <span class="engagement-standard">Engagement: [44.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 44%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>🤖 Local AI Summary · Qwen3.5-0.8B (local):</strong><br>
+            AI may be developing mathematical concepts that experts find unusual.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="44.5" 
+             data-published="Thu, 31 Dec 2026 18:13:23 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="Elizabeth Holmes heads into 2027 still fighting her conviction">
+        <div class="article-number">[14]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/" target="_blank">Elizabeth Holmes heads into 2027 still fighting her conviction</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Thu, 31 Dec 2026 18:13:23 +0000 | ID: de15f84dbae3
+             | <span class="engagement-standard">Engagement: [44.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 44%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Elizabeth Holmes wants a do-over, but she&#x27;ll have to wait until the new year to find out if she gets one.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="44.5" 
+             data-published="Thu, 31 Dec 2026 13:00:55 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Amazon&#x27;s “indigenous breads,” thought to be a fungus, were actually bread">
+        <div class="article-number">[15]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/" target="_blank">Amazon&#x27;s “indigenous breads,” thought to be a fungus, were actually bread</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Thu, 31 Dec 2026 13:00:55 +0000 | ID: 952b568b5668
+             | <span class="engagement-standard">Engagement: [44.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 44%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Misidentified as fungus, humans apparently prepared them and stored them in the soil.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="44.5" 
+             data-published="2026-12-30T09:28:47-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="Google’s Gemini AI code breach is being investigated by the FBI">
+        <div class="article-number">[16]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank">Google’s Gemini AI code breach is being investigated by the FBI</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-30T09:28:47-05:00 | ID: a1fce1c9985b
+             | <span class="engagement-standard">Engagement: [44.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 44%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing &quot;a person familiar with the matter,&quot; the Financial Times reports that Google is working with the agency to resolve the incident, though the extent...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="43.0" 
+             data-published="2026-12-31"
+             data-source="arXiv"
+             data-source-type="arXiv"
+             data-title="FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins">
+        <div class="article-number">[17]</div>
+        <div class="article-title">
+            <span class="source-icon">📚</span>
+            <a href="http://arxiv.org/abs/2612.51199v1" target="_blank">FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins</a>
+        </div>
+        <div class="article-meta">
+            Source: arXiv | Published: 2026-12-31 | ID: 8c99870f42e4
+             | <span class="engagement-standard">Engagement: [43.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 43%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #795548">👩‍💻 Programming</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Research paper by Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo et al.. Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically uns...
+        </div>
+        <div class="source-link">
+            → <a href="http://arxiv.org/abs/2612.51199v1" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="42.5" 
+             data-published="2026-12-31T07:00:00-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="2026’s biggest power play">
+        <div class="article-number">[18]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids" target="_blank">2026’s biggest power play</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-31T07:00:00-05:00 | ID: e36ea615d2dd
+             | <span class="engagement-standard">Engagement: [42.5/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 42%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>, <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            At the start of the year, Meta&#x27;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans ...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="42.0" 
+             data-published="Wed, 30 Dec 2026 13:00:27 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Customers paid the price for smart gadget companies’ growing pains in 2026">
+        <div class="article-number">[19]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/" target="_blank">Customers paid the price for smart gadget companies’ growing pains in 2026</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Wed, 30 Dec 2026 13:00:27 +0000 | ID: ba95ba3c9da4
+             | <span class="engagement-standard">Engagement: [42.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 42%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Op-ed: A fridge should keep food cold, even without the latest software.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="42.0" 
+             data-published="2026-12-31"
+             data-source="arXiv"
+             data-source-type="arXiv"
+             data-title="WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene">
+        <div class="article-number">[20]</div>
+        <div class="article-title">
+            <span class="source-icon">📚</span>
+            <a href="http://arxiv.org/abs/2612.51197v1" target="_blank">WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene</a>
+        </div>
+        <div class="article-meta">
+            Source: arXiv | Published: 2026-12-31 | ID: bdb096f5d6b4
+             | <span class="engagement-standard">Engagement: [42.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 42%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Research paper by Jiahua Dong, Shuai Tang, Yu-Xiong Wang. Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories ei...
+        </div>
+        <div class="source-link">
+            → <a href="http://arxiv.org/abs/2612.51197v1" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="41.0" 
+             data-published="2026-12-31"
+             data-source="arXiv"
+             data-source-type="arXiv"
+             data-title="Clio: Long Video Generation with Memory Caching">
+        <div class="article-number">[21]</div>
+        <div class="article-title">
+            <span class="source-icon">📚</span>
+            <a href="http://arxiv.org/abs/2612.51179v1" target="_blank">Clio: Long Video Generation with Memory Caching</a>
+        </div>
+        <div class="article-meta">
+            Source: arXiv | Published: 2026-12-31 | ID: 6f8b1829d0c1
+             | <span class="engagement-standard">Engagement: [41.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 41%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Research paper by Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian et al.. Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long dur...
+        </div>
+        <div class="source-link">
+            → <a href="http://arxiv.org/abs/2612.51179v1" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="40.0" 
+             data-published="Wed, 30 Dec 2026 17:05:00 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="The worst hacks, breaches, and cyberattacks of 2026">
+        <div class="article-number">[22]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/" target="_blank">The worst hacks, breaches, and cyberattacks of 2026</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Wed, 30 Dec 2026 17:05:00 +0000 | ID: fe582b83b3bf
+             | <span class="engagement-standard">Engagement: [40.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 40%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="40.0" 
+             data-published="2026-12-31"
+             data-source="arXiv"
+             data-source-type="arXiv"
+             data-title="Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior">
+        <div class="article-number">[23]</div>
+        <div class="article-title">
+            <span class="source-icon">📚</span>
+            <a href="http://arxiv.org/abs/2612.51184v1" target="_blank">Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</a>
+        </div>
+        <div class="article-meta">
+            Source: arXiv | Published: 2026-12-31 | ID: 47e5e19ea90b
+             | <span class="engagement-standard">Engagement: [40.0/100] 📰 Standard</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 40%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Research paper by Samarth Raina, Vidhi Bhutani, Raj Milind Taware et al.. Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of in...
+        </div>
+        <div class="source-link">
+            → <a href="http://arxiv.org/abs/2612.51184v1" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="39.0" 
+             data-published="Thu, 31 Dec 2026 12:00:03 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="The best cars Ars Technica drove in 2026">
+        <div class="article-number">[24]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/" target="_blank">The best cars Ars Technica drove in 2026</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Thu, 31 Dec 2026 12:00:03 +0000 | ID: 7df3f473edd9
+             | <span class="engagement-low">Engagement: [39.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 39%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Here are the vehicles that pushed our buttons this year—in a good way.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="39.0" 
+             data-published="Wed, 30 Dec 2026 20:12:33 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="The Trump Administration doesn&#x27;t have a science policy; it has four">
+        <div class="article-number">[25]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/" target="_blank">The Trump Administration doesn&#x27;t have a science policy; it has four</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Wed, 30 Dec 2026 20:12:33 +0000 | ID: 6cf9a673fb7a
+             | <span class="engagement-low">Engagement: [39.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 39%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            The administration&#x27;s approach to science is even more confused than it needs to be.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="39.0" 
+             data-published="Wed, 30 Dec 2026 12:00:04 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Prediction markets in 2026: We don&#x27;t offer gambling. Judges: Yes you do.">
+        <div class="article-number">[26]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/" target="_blank">Prediction markets in 2026: We don&#x27;t offer gambling. Judges: Yes you do.</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Wed, 30 Dec 2026 12:00:04 +0000 | ID: bb67c47708fb
+             | <span class="engagement-low">Engagement: [39.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 39%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            One court after another rejects claim that sports event contracts aren&#x27;t gambling.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="37.5" 
+             data-published="2026-12-31T14:24:54-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="What made California storms bad enough to postpone the Rose Parade">
+        <div class="article-number">[27]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank">What made California storms bad enough to postpone the Rose Parade</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-31T14:24:54-05:00 | ID: b6659c562377
+             | <span class="engagement-low">Engagement: [37.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 37%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            California is reeling from unrelenting rain with a series of storms battering the state through New Years&#x27; Day. With the National Weather Service (NWS) forecasting &quot;extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,&quot; officials have postp...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="37.5" 
+             data-published="2026-12-30T13:25:25-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="Trump signs ban on prediction market gambling involving war and death">
+        <div class="article-number">[28]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank">Trump signs ban on prediction market gambling involving war and death</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-30T13:25:25-05:00 | ID: 50731b1c5ea9
+             | <span class="engagement-low">Engagement: [37.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 37%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determine...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/news/1063637/death-bets-prediction-market-law" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="37.5" 
+             data-published="2026-12-30T10:23:46-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="Snapchat will add a 90-minute time limit for teens as part of child safety settlement">
+        <div class="article-number">[29]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" target="_blank">Snapchat will add a 90-minute time limit for teens as part of child safety settlement</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-30T10:23:46-05:00 | ID: 6b783fc06168
+             | <span class="engagement-low">Engagement: [37.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 37%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="37.0" 
+             data-published="Wed, 30 Dec 2026 18:49:46 +0000"
+             data-source="TechCrunch"
+             data-source-type="RSS"
+             data-title="Is Kalshi stacked against the little guy?">
+        <div class="article-number">[30]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/" target="_blank">Is Kalshi stacked against the little guy?</a>
+        </div>
+        <div class="article-meta">
+            Source: TechCrunch | Published: Wed, 30 Dec 2026 18:49:46 +0000 | ID: 27873adb5ee5
+             | <span class="engagement-low">Engagement: [37.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 37%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
+        </div>
+        <div class="source-link">
+            → <a href="https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="35.5" 
+             data-published="2026-12-30T17:59:07-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="The EPA won’t pull the plug on its online archive just yet">
+        <div class="article-number">[31]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay" target="_blank">The EPA won’t pull the plug on its online archive just yet</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-30T17:59:07-05:00 | ID: e9c29ac56938
+             | <span class="engagement-low">Engagement: [35.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 35%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it&#x27;s going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire th...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/policy/1063798/epa-web-archive-delay" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="34.5" 
+             data-published="2026-12-31 18:49"
+             data-source="Reddit (r/MachineLearning)"
+             data-source-type="Reddit"
+             data-title="Life feels a little cruel right now [D]">
+        <div class="article-number">[32]</div>
+        <div class="article-title">
+            <span class="source-icon">🗨️</span>
+            <a href="https://reddit.com/r/MachineLearning/comments/1yyb7je/life_feels_a_little_cruel_right_now_d/" target="_blank">Life feels a little cruel right now [D]</a>
+        </div>
+        <div class="article-meta">
+            Source: Reddit (r/MachineLearning) | Published: 2026-12-31 18:49 | ID: 889cb425c23a
+             | <span class="engagement-low">Engagement: [34.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 34%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #4CAF50">🤖 Ai Ml</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            I don&#x27;t really know how to put this into words. I&#x27;ve spent a significant part of the past year working towards something I genuinely believed in. Countless hours, experiments, revisions, rejections, starting over, and trying again. I finally thought I was getting somewhere. My paper went through a.....
+        </div>
+        <div class="source-link">
+            → <a href="https://reddit.com/r/MachineLearning/comments/1yyb7je/life_feels_a_little_cruel_right_now_d/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="34.0" 
+             data-published="Wed, 30 Dec 2026 21:07:58 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Do drummers face higher death risk? An analysis of the Spinal Tap curse">
+        <div class="article-number">[33]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/" target="_blank">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Wed, 30 Dec 2026 21:07:58 +0000 | ID: d77320fb7abf
+             | <span class="engagement-low">Engagement: [34.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 34%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            &quot;Dozens of people spontaneously combust each year; it&#x27;s just not widely reported.&quot;
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="34.0" 
+             data-published="Tue, 29 Dec 2026 20:41:40 +0000"
+             data-source="Ars Technica"
+             data-source-type="RSS"
+             data-title="Politics overrules personal experience: partisanship and antidepressants">
+        <div class="article-number">[34]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/" target="_blank">Politics overrules personal experience: partisanship and antidepressants</a>
+        </div>
+        <div class="article-meta">
+            Source: Ars Technica | Published: Tue, 29 Dec 2026 20:41:40 +0000 | ID: 10ea6f3e57cc
+             | <span class="engagement-low">Engagement: [34.0/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 34%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Reading people info on RFK Jr.&#x27;s statements makes an existing polarization worse.
+        </div>
+        <div class="source-link">
+            → <a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="32.5" 
+             data-published="2026-12-31T07:00:00-05:00"
+             data-source="The Verge"
+             data-source-type="RSS"
+             data-title="Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas">
+        <div class="article-number">[35]</div>
+        <div class="article-title">
+            <span class="source-icon">📰</span>
+            <a href="https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas" target="_blank">Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas</a>
+        </div>
+        <div class="article-meta">
+            Source: The Verge | Published: 2026-12-31T07:00:00-05:00 | ID: 15d3aaa6b048
+             | <span class="engagement-low">Engagement: [32.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 32%"></div></div>
+            
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            At Formula 1&#x27;s Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG&#x27;s famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it&#x27;...
+        </div>
+        <div class="source-link">
+            → <a href="https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="32.5" 
+             data-published="2027-01-01 00:54"
+             data-source="Reddit (r/technology)"
+             data-source-type="Reddit"
+             data-title="European banks shut off online services as cyberattacks surge">
+        <div class="article-number">[36]</div>
+        <div class="article-title">
+            <span class="source-icon">🗨️</span>
+            <a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank">European banks shut off online services as cyberattacks surge</a>
+        </div>
+        <div class="article-meta">
+            Source: Reddit (r/technology) | Published: 2027-01-01 00:54 | ID: e2770999b1ff
+             | <span class="engagement-low">Engagement: [32.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 32%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #F44336">🔒 Security</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Reddit discussion in r/technology with 6422 upvotes and 404 comments.
+        </div>
+        <div class="source-link">
+            → <a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="30.5" 
+             data-published="2027-01-01 05:26"
+             data-source="Reddit (r/technology)"
+             data-source-type="Reddit"
+             data-title="Anthropic says it &#x27;unintentionally&#x27; sent 2 years of user data to outside firm">
+        <div class="article-number">[37]</div>
+        <div class="article-title">
+            <span class="source-icon">🗨️</span>
+            <a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12" target="_blank">Anthropic says it &#x27;unintentionally&#x27; sent 2 years of user data to outside firm</a>
+        </div>
+        <div class="article-meta">
+            Source: Reddit (r/technology) | Published: 2027-01-01 05:26 | ID: 3ef12876eb34
+             | <span class="engagement-low">Engagement: [30.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 30%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #E91E63">🏢 Big Tech</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Reddit discussion in r/technology with 5627 upvotes and 310 comments.
+        </div>
+        <div class="source-link">
+            → <a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="30.5" 
+             data-published="2026-12-31 12:34"
+             data-source="Reddit (r/programming)"
+             data-source-type="Reddit"
+             data-title="Contributing to Firefox in 2026">
+        <div class="article-number">[38]</div>
+        <div class="article-title">
+            <span class="source-icon">🗨️</span>
+            <a href="https://sajidanwar.com/blog/2026/contributing-to-firefox/" target="_blank">Contributing to Firefox in 2026</a>
+        </div>
+        <div class="article-meta">
+            Source: Reddit (r/programming) | Published: 2026-12-31 12:34 | ID: 96086b74b4a2
+             | <span class="engagement-low">Engagement: [30.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 30%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #795548">👩‍💻 Programming</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Reddit discussion in r/programming with 205 upvotes and 28 comments.
+        </div>
+        <div class="source-link">
+            → <a href="https://sajidanwar.com/blog/2026/contributing-to-firefox/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <article data-engagement="30.5" 
+             data-published="2027-01-01 02:16"
+             data-source="Reddit (r/programming)"
+             data-source-type="Reddit"
+             data-title="Cookies refreshed: RFC 10025">
+        <div class="article-number">[39]</div>
+        <div class="article-title">
+            <span class="source-icon">🗨️</span>
+            <a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/" target="_blank">Cookies refreshed: RFC 10025</a>
+        </div>
+        <div class="article-meta">
+            Source: Reddit (r/programming) | Published: 2027-01-01 02:16 | ID: e61411c7acbb
+             | <span class="engagement-low">Engagement: [30.5/100] 📄 Low Impact</span>
+            <div class="engagement-bar"><div class="engagement-fill" style="width: 30%"></div></div>
+             | Topics: <span class="topic-tag" style="color: #795548">👩‍💻 Programming</span>
+        </div>
+        <div class="article-description">
+            <strong>📄 Description:</strong><br>
+            Reddit discussion in r/programming with 138 upvotes and 15 comments.
+        </div>
+        <div class="source-link">
+            → <a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/" target="_blank">Read full article</a>
+        </div>
+    </article>
+
+    <div class="footer">
+        Generated by Daily Briefing Engine at 2027-01-01 12:45:58 | 
+        <a href="../../../../index.html">Back to Archive</a>
+    </div>
+</body>
+</html>
